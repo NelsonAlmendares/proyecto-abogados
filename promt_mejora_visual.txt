@@ -1,0 +1,44 @@
+Estoy trabajando en el sitio web de la Lic. Verónica Paniagua, abogada y notaria de El Salvador que atiende en Los Ángeles, California. El sitio corre en http://localhost:5175/. Antes de cambiar nada, revisa la estructura del proyecto (framework, archivos de contenido, estilos, rutas) y dime cómo está organizado.
+
+Objetivo: hacer el sitio más informativo y amigable para el público, sin cambiar el diseño visual general. Agrega las secciones y textos que faltan siguiendo el estilo actual.
+
+Contexto del sitio actual:
+- Hero: "Abogado y Notario de El Salvador en EE.UU.", con autorización de la Corte Suprema de Justicia de El Salvador.
+- Sección "Especialidad en Poderes" con tres tarjetas sin descripción: Poderes Judiciales con cláusula especial, Poder General Administrativo y Poderes Especiales.
+- Sección "Áreas de práctica" con nueve servicios que solo muestran el título y llevan al teléfono: Compra-Venta, Testamentos, Herencias, Apostillas, Declaraciones Juradas, Adecuación del nombre, Reconocimiento de hijos, Traducciones y Rectificación de partida de nacimiento.
+- Contacto: teléfono +1 (310) 386-3785, email veronicapaniagua1978@gmail.com, dirección 1605 W Olympic Blvd, Edificio La Curacao, Nivel 9, Suite 9085, Los Ángeles, CA 90015.
+- Idiomas: botones ES y EN.
+
+Tareas:
+
+1. Descripciones de servicios: convierte cada una de las nueve tarjetas en una tarjeta con título, descripción de 2 o 3 líneas (qué es y para qué sirve en El Salvador) y un enlace "Consultar" que lleve a la sección de contacto o abra un formulario. Redacta los textos en español y deja la versión en inglés preparada en el sistema de traducciones.
+
+2. Sección "Cómo funciona": 4 pasos (consulta inicial, envío de documentos, firma y autorización, entrega o envío a El Salvador), con íconos sencillos.
+
+3. Sección "Qué documentos necesito": lista de requisitos generales y, por servicio, los documentos típicos. Marca con [VERIFICAR] lo que no esté confirmado.
+
+4. Preguntas frecuentes: 6 a 8 preguntas, por ejemplo si se puede hacer a distancia, cuánto tarda una apostilla, si hay que presentarse en persona y cómo se envía el documento a El Salvador. Respuestas breves y marcadas [VERIFICAR] cuando dependan de la ley vigente.
+
+5. Botón flotante de WhatsApp: usa el mismo número +1 (310) 386-3785 con el enlace https://wa.me/13103863785. Déjalo visible en móvil.
+
+6. Sección "Sobre mí": bloque con marcadores para formación, años de experiencia y foto. Usa [COMPLETAR] en vez de inventar datos.
+
+7. Número de carné o registro notarial: agrega un espacio junto a la frase de autorización con el texto [NÚMERO DE CARNÉ].
+
+8. Cita o formulario: agrega un formulario sencillo con nombre, teléfono o email, servicio de interés y mensaje. No lo conectes a ningún servicio externo; deja un comentario indicando dónde se conectaría.
+
+9. Horario de atención: bloque con marcador [HORARIO] y una nota sobre la zona horaria del Pacífico.
+
+10. Aviso legal: pie de página con un texto breve sobre el alcance informativo del sitio, marcado [REVISAR CON LA LICENCIADA].
+
+11. Arreglos menores: quita los separadores "/ / /" de la sección de servicios y revisa que todo el contenido tenga versión en inglés.
+
+Reglas:
+- No inventes precios, años de experiencia, número de carné, horarios, testimonios ni datos legales. Usa marcadores visibles como [COMPLETAR] o [VERIFICAR].
+- Mantén los estilos, colores y tipografías existentes.
+- Haz los cambios en pasos pequeños y resume qué archivos tocaste al final.
+- Después de cada cambio importante, revisa que la página siga cargando en localhost sin errores de consola.
+
+Al terminar, dame un resumen con: archivos modificados, lista de marcadores [COMPLETAR] / [VERIFICAR] que la licenciada debe llenar, y cualquier duda antes de publicar.
+
+Ahora voy a buscar sitios de portafolio de abogados y notarios para tomar como referencia.
